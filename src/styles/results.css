@@ -36,3 +36,33 @@
 .plot-diagram polyline { stroke: var(--accent); stroke-width: 2.5px; fill: none; stroke-linejoin: round; stroke-linecap: round; vector-effect: non-scaling-stroke; }
 .plot-diagram polyline[data-tone=neutral] { stroke: var(--muted); stroke-dasharray: 6 5; }
 .plot-diagram polyline[data-tone=warn] { stroke: var(--warn); }
+
+.map-figure { margin: 0 0 15px; }
+.map-diagram { display: block; width: 100%; max-height: 430px; background: var(--bg); border: 1px solid var(--line); }
+.map-diagram .room { fill: var(--panel); stroke: var(--line); vector-effect: non-scaling-stroke; }
+.map-diagram .stage { fill: var(--panel-strong); stroke: var(--line); vector-effect: non-scaling-stroke; }
+.map-diagram .stage-label { fill: var(--muted); font-size: 18px; font-weight: 600; }
+.map-diagram .axis { stroke: var(--line); stroke-dasharray: 6 6; vector-effect: non-scaling-stroke; }
+.map-diagram .axis-label { fill: var(--muted); font-size: 14px; }
+.map-diagram .anchor circle { fill: var(--accent); }
+.map-diagram .anchor text { fill: var(--fg); font-size: 15px; }
+.map-diagram .wall line { stroke: var(--muted); stroke-width: 3px; vector-effect: non-scaling-stroke; }
+.map-diagram .wall.measured line { stroke: var(--good); }
+.map-diagram .wall text { fill: var(--muted); font-size: 14px; }
+.map-diagram .wall.measured text { fill: var(--good); }
+.map-diagram .seat-mark circle { fill: var(--panel-strong); stroke: var(--muted); stroke-width: 2px; vector-effect: non-scaling-stroke; }
+.map-diagram .seat-mark text { fill: var(--fg); }
+.map-diagram .seat-no { font: 600 20px var(--code); }
+.map-diagram .seat-name { font-size: 15px; font-weight: 600; }
+.map-diagram .seat-side { fill: var(--muted); font-size: 13px; }
+.map-diagram .seat-mark.field circle { fill: color-mix(in oklch, var(--accent) 22%, var(--panel)); stroke: var(--accent); }
+.map-diagram .seat-mark.measured circle { stroke: var(--good); }
+.map-diagram .seat-mark.pending circle { stroke: var(--warn); stroke-dasharray: 5 4; }
+.map-diagram .seat-mark.pending .seat-side { fill: var(--warn); }
+.map-diagram .seat-mark.conflict circle { fill: color-mix(in oklch, var(--warn) 30%, var(--panel)); stroke: var(--warn); }
+.map-legend { display: flex; flex-wrap: wrap; gap: 14px; margin: 12px 0 0; font-size: 12px; color: var(--muted); }
+.map-legend .key { display: inline-block; width: 12px; height: 12px; border-radius: 50%; border: 2px solid var(--muted); margin-right: 5px; vertical-align: -2px; }
+.map-legend .key.field { border-color: var(--accent); background: color-mix(in oklch, var(--accent) 22%, var(--panel)); }
+.map-legend .key.measured { border-color: var(--good); }
+.map-legend .key.pending { border-color: var(--warn); border-style: dashed; }
+.map-legend .key.conflict { border-color: var(--warn); background: color-mix(in oklch, var(--warn) 30%, var(--panel)); }
